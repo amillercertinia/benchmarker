@@ -1,5 +1,10 @@
 # Benchmarker - Changelog
 
+## 6.0.1
+
+- Change UI test alert logic to use 15 days worth of results for averages.
+- Change UI test alert logic to ignore tests with less than 15 days worth of results.
+
 ## 6.0.0
 
 ### Breaking Changes
